@@ -1,0 +1,5 @@
+id,label,feature_1
+1,cat,0.5
+2,dog,0.8
+3,cat,0.3
+4,dog,0.9
